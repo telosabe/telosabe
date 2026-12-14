@@ -336,3 +336,26 @@ button{font:inherit;color:inherit}
  .hero-card>.cut>.pill,.svc-card>.cut>.pill{width:calc(100% - 24px)!important}
  .hero-card>.inv:not(.inv-t),.svc-card>.inv:not(.inv-t){right:calc(100% - 44px)!important}
 }
+
+/* цены и абонемент в карточке услуг */
+.bono{font-size:15px;line-height:1.55;color:var(--cream)}
+.price-note{margin-top:10px;font-size:14px;color:var(--soft)}
+@media (max-width:900px){.price-note{order:-1;margin:0 0 8px}}
+/* юридические страницы */
+.legal-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.legal-top .langs{display:flex!important}
+.legal-doc{max-width:760px;display:block}
+.legal-doc h1{font-size:52px;line-height:1.05;margin:0 0 32px}
+.legal-doc h2{font-size:15px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;margin:40px 0 14px;padding-top:14px;border-top:1px solid var(--ink)}
+.legal-doc p,.legal-doc li{font-size:16px;line-height:1.65;margin:0 0 12px}
+.legal-doc ul,.legal-doc ol{padding-left:22px;margin:0 0 14px}
+.legal-doc a{color:var(--green)}
+.legal-back{margin-top:40px!important}
+@media (max-width:900px){.legal-doc h1{font-size:36px}}
+
+/* временное уведомление: запись скоро откроется */
+.soon{background:var(--cream);color:var(--deep);text-align:center;font-size:14px;line-height:1.45;padding:10px 16px}
+.soon-note{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);line-height:1.5}
+
+.dur small{font-size:12px;letter-spacing:0.02em;text-transform:none;opacity:.75}
+@media (max-width:600px){.svc-head{flex-direction:column;align-items:flex-start;gap:14px}.durs{justify-content:flex-start}}
